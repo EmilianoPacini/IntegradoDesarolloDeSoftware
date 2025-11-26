@@ -12,10 +12,11 @@ API REST desarrollada en Java con Spring Boot para detectar si un humano es muta
 
 La API se encuentra desplegada y accesible públicamente en Render.
 
-👉 **URL Base:** [https://integradordesarrallosoftware.onrender.com](https://integradordesarrallosoftware.onrender.com)
+👉 **URL Base:** [https://integradodesarollodesoftware-pacini.onrender.com](https://integradodesarollodesoftware-pacini.onrender.com)
 
-- **Swagger UI (Documentación):** [https://integradordesarrallosoftware.onrender.com/swagger-ui.html](https://integradordesarrallosoftware.onrender.com/swagger-ui.html)
-- **Health Check:** [https://integradordesarrallosoftware.onrender.com/actuator/health](https://integradordesarrallosoftware.onrender.com/actuator/health)
+- **Swagger UI (Documentación):** [https://integradodesarollodesoftware-pacini.onrender.com/swagger-ui.html](https://integradodesarollodesoftware-pacini.onrender.com/swagger-ui.html)
+
+- **Health Check:** [https://integradodesarollodesoftware-pacini.onrender.com/actuator/health](https://integradodesarollodesoftware-pacini.onrender.com/actuator/health)
 
 ## 👤 Datos del Alumno
 
@@ -55,7 +56,7 @@ La API se encuentra desplegada y accesible públicamente en Render.
 
 1. **Clonar el repositorio:**
    ```bash
-   git clone https://github.com/Rom4n10/IntegradorDesarralloSoftware
+   git clone https://github.com/EmilianoPacini/IntegradoDesarolloDeSoftware.git
    cd Mutantes
    ```
 
@@ -92,7 +93,7 @@ La aplicación estará disponible en `http://localhost:8080`.
 La API cuenta con documentación interactiva generada con Swagger UI.
 
 - 👉 **Local:** [http://localhost:8080/swagger-ui.html](http://localhost:8080/swagger-ui.html)
-- 👉 **Nube:** [https://integradordesarrallosoftware.onrender.com/swagger-ui.html](https://integradordesarrallosoftware.onrender.com/swagger-ui.html)
+- 👉 **Nube:** [https://integradodesarollodesoftware-pacini.onrender.com/swagger-ui.html](https://integradodesarollodesoftware-pacini.onrender.com/swagger-ui.html)
 
 ### Endpoints Principales
 
